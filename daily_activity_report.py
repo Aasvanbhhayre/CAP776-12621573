@@ -7,6 +7,8 @@ from statistics import mean
 import openpyxl
 
 
+import utils.transport
+import utils.session
 def clean_header(value):
     if value is None:
         return ""
